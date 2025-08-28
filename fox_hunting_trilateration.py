@@ -254,13 +254,13 @@ def _(
         distance_diff_12 = time_delays[0] * c  # d2 - d1
         x_hyp1, y_hyp1 = generate_hyperbola_points(receivers[0], receivers[1], distance_diff_12)
         if len(x_hyp1) > 0:
-            ax.scatter(x_hyp1, y_hyp1, c='purple', s=3, alpha=0.6, label='Hyperbola 1 (R1-R2)')
+            ax.scatter(x_hyp1, y_hyp1, c='purple', s=8, alpha=0.8, label='Hyperbola 1 (R1-R2)')
 
         # Hyperbola 2: R1-R3 pair
         distance_diff_13 = time_delays[1] * c  # d3 - d1
         x_hyp2, y_hyp2 = generate_hyperbola_points(receivers[0], receivers[2], distance_diff_13)
         if len(x_hyp2) > 0:
-            ax.scatter(x_hyp2, y_hyp2, c='orange', s=3, alpha=0.6, label='Hyperbola 2 (R1-R3)')
+            ax.scatter(x_hyp2, y_hyp2, c='orange', s=8, alpha=0.8, label='Hyperbola 2 (R1-R3)')
 
         # Plot receivers
         for i, (rx, ry) in enumerate(receivers):
